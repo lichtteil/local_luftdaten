@@ -21,21 +21,8 @@ from .conftest import FIXTURE_FILES, load_fixture_json
 FIRMWARE_METADATA_KEYS = {"samples", "min_micro", "max_micro", "interval"}
 
 # Value types seen in real devices that the integration does not expose yet.
-KNOWN_UNSUPPORTED_KEYS = {
-    # Remove once PR #81 (RadSens, closes #45/#51) is merged.
-    "RadSens_radiation_static",
-    # Remove once PR #82 (DNMS, closes #52) is merged.
-    "DNMS_noise_LAeq",
-    "DNMS_noise_LA_min",
-    "DNMS_noise_LA_max",
-    # SPS30 number concentrations and typical particle size, requested in #80.
-    "SPS30_N05",
-    "SPS30_N1",
-    "SPS30_N25",
-    "SPS30_N4",
-    "SPS30_N10",
-    "SPS30_TS",
-}
+# Empty: every value_type in the fixture corpus is currently supported.
+KNOWN_UNSUPPORTED_KEYS: set[str] = set()
 
 
 def _value_type_cases() -> list[tuple[str, str]]:

@@ -232,10 +232,8 @@ async def test_pm_icons(hass: HomeAssistant, device: FakeDevice, freezer) -> Non
     assert icon("sensor.feinstaub_pm1") == "mdi:thought-bubble-outline"
     assert icon("sensor.feinstaub_pm10") == "mdi:thought-bubble"
     assert icon("sensor.feinstaub_pm2_5") == "mdi:thought-bubble-outline"
-    # Characterization: current behavior, possibly unintended
-    # PM4 uses device class PM25 (no PM4 class exists), so it shows as pm25.
     assert icon("sensor.feinstaub_pm4") == "mdi:thought-bubble-outline"
-    assert hass.states.get("sensor.feinstaub_pm4").attributes[ATTR_DEVICE_CLASS] == "pm25"
+    assert hass.states.get("sensor.feinstaub_pm4").attributes[ATTR_DEVICE_CLASS] == "pm4"
     assert icon("sensor.feinstaub_wifi_signal") is None
 
 
