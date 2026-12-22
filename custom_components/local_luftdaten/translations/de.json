@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Lokale Luftdaten",
+        "description": "Richte deinen lokalen Luftdaten-Sensor ein.",
+        "data": {
+          "host": "Host",
+          "monitored_conditions": "Überwachte Messgrößen",
+          "name": "Name",
+          "resource": "Vorlage für die Ressourcen-URL",
+          "verify_ssl": "SSL-Zertifikat überprüfen",
+          "scan_interval": "Abfrageintervall (Sekunden)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Dieser Host ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Optionen für lokale Luftdaten",
+        "data": {
+          "host": "Host",
+          "monitored_conditions": "Überwachte Messgrößen",
+          "name": "Name",
+          "resource": "Vorlage für die Ressourcen-URL",
+          "verify_ssl": "SSL-Zertifikat überprüfen",
+          "scan_interval": "Abfrageintervall (Sekunden)"
+        }
+      }
+    }
+  }
+}
